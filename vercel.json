@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "functions": {
+    "api/router.php": {
+      "runtime": "vercel-php@0.9.0",
+      "includeFiles": "{*.php,admin/**,user/**,includes/**,config/**,data/**,api/**}"
+    }
+  },
+  "routes": [
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/router.php"
+    }
+  ]
+}
